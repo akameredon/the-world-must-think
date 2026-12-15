@@ -1,0 +1,11 @@
+export const metadata = { title: "Editorial Standards | THE WORLD MUST THINK", description: "Our standards for accuracy, fairness, health information, corrections and editorial independence." };
+const items = [
+["Accuracy","We verify factual claims, quotations, dates and statistics against original or authoritative sources. We link to primary sources wherever possible and clearly label uncertainty."],
+["Opinion and reporting","Commentary is presented as commentary. Allegations are attributed and require credible evidence. We do not imply that an unverified allegation is established fact."],
+["Public figures","We scrutinize public actions, statements and institutional decisions. We do not invent quotes, private conduct or motives."],
+["Health and science","We use reputable medical and scientific sources. We do not publish unsupported health claims, stigmatize people based on health status or present opinion as clinical evidence."],
+["Human dignity","We debate beliefs, policies and institutions without dehumanizing people or encouraging discrimination or violence."],
+["Corrections","Readers may submit correction requests through the publication's social channels. Material errors will be reviewed promptly and corrected transparently, with the article's update date noted."],
+["Independence","We aim to distinguish editorial judgement from advertising, sponsorship and outside influence. Sponsored content, if introduced, must be clearly labelled."]
+];
+export default function Standards(){return <main><header className="topbar"><a className="brand" href="/">THE WORLD MUST THINK<span>.</span></a><nav><a href="/#latest">Stories</a><a href="/about">About</a></nav></header><article className="articlePage"><a className="back" href="/">← HOME</a><div className="sectionLabel">OUR PROMISE TO READERS</div><h1>Editorial standards</h1><p className="articleDeck">Bold ideas deserve rigorous standards. These principles guide every article we publish.</p><div className="articleBody">{items.map(([title,body])=><section key={title}><h2>{title}</h2><p>{body}</p></section>)}</div></article><footer><a className="brand" href="/">THE WORLD MUST THINK<span>.</span></a><span>© 2026 · Independent editorial publication</span><span>Founder: Akadonye Macdonald</span></footer></main>;}

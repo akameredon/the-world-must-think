@@ -12,7 +12,7 @@ export default function Home() {
     (a.title + " " + a.deck + " " + a.body).toLowerCase().includes(query.toLowerCase())
   ), [query, category]);
   return <main>
-    <header className="topbar"><a className="brand" href="#">THE WORLD MUST THINK<span>.</span></a><nav><a href="#latest">Latest stories</a><a href="#mission">Our mission</a><a href="https://github.com/akameredon/the-world-must-think" target="_blank" rel="noreferrer">Open source</a></nav></header>
+    <header className="topbar"><a className="brand" href="#">THE WORLD MUST THINK<span>.</span></a><nav><a href="#latest">Latest stories</a><a href="#mission">Our mission</a><a href="/editorial-standards">Editorial standards</a><a href="https://github.com/akameredon/the-world-must-think" target="_blank" rel="noreferrer">Open source</a></nav></header>
     <section className="hero">
       <div className="eyebrow">INDEPENDENT INTERNATIONAL EDITORIAL</div>
       <h1>The world must <em>think.</em></h1>
