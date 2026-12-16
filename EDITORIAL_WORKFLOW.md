@@ -1,36 +1,31 @@
-# THE WORLD MUST THINK — Publishing Workflow
+# THE WORLD MUST THINK — Editorial Workflow
 
 ## Editorial stages
-1. **Pitch** — assign a unique article number, subject, thesis, audience and intended collection.
-2. **Research** — prioritize primary sources: official speeches, laws, datasets, court records, institutional reports and peer-reviewed research. Record publication date, exact URL and relevant passage.
-3. **Draft** — write an original argument with a distinct angle; avoid recycled structures and unsupported claims.
-4. **Fact-check** — verify every named person, quotation, statistic, date and allegation against the original source. Attribute claims and distinguish fact, analysis, opinion and uncertainty.
-5. **Safety and fairness review** — no dehumanizing language, medical misinformation, fabricated quotations, unsupported allegations or group-based claims. Seek comment from identifiable subjects when publishing serious allegations.
-6. **Copy-edit and SEO** — headline, standfirst, author, publication date, section, meta description, readable headings, source links and social excerpt.
-7. **Publish** — post on the website first; then adapt the article for Facebook and X with the canonical URL. Do not paste the full article into every social post.
-8. **Verify** — open the published page and social permalink; confirm title, text, links, images and mobile layout.
-9. **Measure** — record views, engaged time, shares, comments, referrals and corrections after 24 hours and 7 days.
-10. **Improve** — use audience response to inform future pitches without sacrificing accuracy or independence.
+1. **Pitch** — define the question, public-interest value, intended audience and editorial angle.
+2. **Research** — prioritise primary sources: laws, official records, datasets, speeches, institutional reports and peer-reviewed research. Record URLs, dates and relevant passages.
+3. **Draft** — write original work with a clear thesis. Separate facts from interpretation and flag claims needing stronger evidence.
+4. **Fact-check** — verify names, quotations, dates, statistics and allegations against underlying sources. Confirm every link supports the statement.
+5. **Fairness and safety review** — assess context, right of reply, privacy, conflicts and potential harm. Avoid dehumanizing or discriminatory language.
+6. **Copy-edit** — review headline, standfirst, author, date, section, readability, links, metadata and social excerpt.
+7. **Publish** — publish the reviewed article on the website as the canonical version. Label opinion and sponsored material clearly.
+8. **Verify** — open the live page on mobile and desktop; check title, text, links, images and canonical URL.
+9. **Correct and learn** — review feedback and log material corrections. Use audience data to improve coverage without compromising accuracy.
 
 ## Publication status
 - Draft: writing in progress.
-- Fact-check: research and claims under review.
-- Ready: editorial and factual review complete.
+- Fact-check: claims and sources under review.
+- Ready: editorial review complete.
 - Published: public URL verified.
-- Updated: material correction or revision logged.
+- Updated: material revision or correction recorded.
 
-## Social workflow
-- Website is the canonical source.
-- Facebook: publish a concise editorial hook, one central question and the canonical article URL.
-- X: publish a concise post or a short thread, cite the source institution where useful, and include the canonical URL.
-- Verify each post and retain its public permalink. Avoid duplicate retries after uncertain API responses.
-
-## Cadence
-Start with 3–5 thoroughly checked articles per week. Review engagement and correction requests weekly. Increase volume only when research and fact-checking capacity can support it.
-
-## Analytics
-Track article number, title, topic, author, publication time, canonical URL, Facebook URL, X URL, 24-hour reach, 7-day reach, engagement, referral traffic, and corrections.
+## Starting cadence
+Aim for three to five carefully reviewed articles per week. Increase volume only when research and verification capacity can support it.
 
 ## Editorial ownership
 Founder and Principal Contributor: Akadonye Macdonald.
 Publication: THE WORLD MUST THINK.
+
+## Reader accountability
+Correction requests: /corrections
+General enquiries: macdonaldakadonye@gmail.com
+Public standards: /editorial-standards
