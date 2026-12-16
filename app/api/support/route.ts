@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { randomUUID } from "crypto";
 const allowedAmounts = new Set([1000, 2000, 5000, 10000, 25000]);
 export async function POST(request) {
   const secret = process.env.PAYSTACK_SECRET_KEY;
@@ -7,9 +8,9 @@ export async function POST(request) {
     const body = await request.json();
     const email = String(body.email || "").trim().toLowerCase();
     const amount = Number(body.amount);
-    if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)) return NextResponse.json({ error: "Enter a valid email address." }, { status: 400 });
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return NextResponse.json({ error: "Enter a valid email address." }, { status: 400 });
     if (!allowedAmounts.has(amount)) return NextResponse.json({ error: "Choose one of the listed contribution amounts." }, { status: 400 });
-    const reference = "twmmt_" + crypto.randomUUID().replace(/-/g, "");
+    const reference = "twmmt_" + randomUUID().replace(/-/g, "");
     const origin = new URL(request.url).origin;
     const response = await fetch("https://api.paystack.co/transaction/initialize", { method: "POST", headers: { Authorization: "Bearer " + secret, "Content-Type": "application/json" }, body: JSON.stringify({ email, amount: amount * 100, currency: "NGN", reference, callback_url: origin + "/support/thanks" }), cache: "no-store" });
     const result = await response.json();
