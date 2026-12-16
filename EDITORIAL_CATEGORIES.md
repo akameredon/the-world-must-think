@@ -23,8 +23,8 @@ Markets, jobs, inequality, entrepreneurship, household economics, development an
 ## 7. Ideas, history and the public record
 History, philosophy, public memory, institutions, influential ideas and evidence-led examination of widely repeated narratives.
 
-## Existing homepage tags
-Power & psychology; Relationships; Masculinity & wellbeing; Leadership & accountability; Wealth & relationships; Generational power; Leadership & governance; Youth & society; Generational change; Education & governance.
+## Current homepage tags
+Power & psychology; Relationships; Masculinity & wellbeing; Leadership & accountability; Wealth & relationships; Generational power; Leadership & governance; Youth & society; Generational change; Education & governance; Technology & society; AI & education; Wealth & work; Ideas & public record; Health & wellbeing.
 
 ## Tagging rule
 Choose the category that best describes the article's central question, not merely one keyword mentioned in it. Do not create a new tag for a one-off phrase if an existing category fits.
