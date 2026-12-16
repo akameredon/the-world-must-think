@@ -12,7 +12,7 @@ export default function Home() {
     (a.title + " " + a.deck + " " + a.body).toLowerCase().includes(query.toLowerCase())
   ), [query, category]);
   return <main>
-    <header className="topbar"><a className="brand" href="#">THE WORLD MUST THINK<span>.</span></a><nav><a href="#latest">Latest stories</a><a href="#mission">Our mission</a><a href="/editorial-standards">Editorial standards</a><a href="https://github.com/akameredon/the-world-must-think" target="_blank" rel="noreferrer">Open source</a></nav></header>
+    <header className="topbar"><a className="brand" href="#">THE WORLD MUST THINK<span>.</span></a><nav><a href="#latest">Latest stories</a><a href="#mission">Our mission</a><a href="/editorial-standards">Editorial standards</a><a href="/advertise">Partner with us</a><a href="/support">Support us</a><a href="https://github.com/akameredon/the-world-must-think" target="_blank" rel="noreferrer">Open source</a></nav></header>
     <section className="hero">
       <div className="eyebrow">INDEPENDENT INTERNATIONAL EDITORIAL</div>
       <h1>The world must <em>think.</em></h1>
@@ -26,7 +26,7 @@ export default function Home() {
       <div className="articleGrid">{filtered.map((a)=> <article className="storyCard" key={a.n}><div className="cardTop"><span>ARTICLE {a.n}</span><span>{a.category}</span></div><h3>{a.title}</h3><p className="deck">{a.deck}</p><div className="cardBottom"><span>AKADONYE MACDONALD · {a.date.toUpperCase()}</span><a href={"/articles/"+a.slug}>READ STORY ↗</a></div></article>)}</div>
       {filtered.length===0 && <p className="empty">No stories match that search. Try another phrase.</p>}
     </section>
-    <section className="closing"><div className="sectionLabel">THE CONVERSATION CONTINUES</div><h2>Don't inherit the world<br/>without <em>questioning it.</em></h2><p>Read critically. Challenge respectfully. Share responsibly.</p><div className="socialLinks"><a href="https://www.facebook.com/" target="_blank" rel="noreferrer">FACEBOOK ↗</a><a href="https://x.com/" target="_blank" rel="noreferrer">X ↗</a><a href="https://github.com/akameredon/the-world-must-think" target="_blank" rel="noreferrer">GITHUB ↗</a></div></section>
-    <footer><a className="brand" href="#">THE WORLD MUST THINK<span>.</span></a><span>© 2026 · Independent editorial publication</span><span>Founder: Akadonye Macdonald</span></footer>
+    <section className="revenueBand"><div><div className="sectionLabel">SUSTAIN INDEPENDENT JOURNALISM</div><h2>Good ideas need<br/><em>independent support.</em></h2><p>Partner with our publication, reach an engaged readership or help fund thoughtful public-interest journalism.</p></div><div className="revenueActions"><a href="/advertise">ADVERTISE & PARTNER ↗</a><a href="/support">SUPPORT THE PUBLICATION ↗</a></div></section><section className="closing"><div className="sectionLabel">THE CONVERSATION CONTINUES</div><h2>Don't inherit the world<br/>without <em>questioning it.</em></h2><p>Read critically. Challenge respectfully. Share responsibly.</p><div className="socialLinks"><a href="https://www.facebook.com/" target="_blank" rel="noreferrer">FACEBOOK ↗</a><a href="/advertise">ADVERTISE ↗</a><a href="https://github.com/akameredon/the-world-must-think" target="_blank" rel="noreferrer">GITHUB ↗</a></div></section>
+    <footer><a className="brand" href="#">THE WORLD MUST THINK<span>.</span></a><span>© 2026 · Independent editorial publication</span><span>Founder: Akadonye Macdonald</span><span><a href="/advertise">Advertise</a> · <a href="/support">Support</a> · <a href="/editorial-standards">Standards</a></span></footer>
   </main>;
 }
